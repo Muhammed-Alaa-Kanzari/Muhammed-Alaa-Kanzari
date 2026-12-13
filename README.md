@@ -19,4 +19,4 @@
 
 ### Let’s build something
 
-[Portfolio](https://medalaa.nexacrafters.com) · [medalaa@nexacrafters.com](mailto:medalaa@nexacrafters.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-alaa-kanzari) · [X](https://x.com/MedAlaaKanzari)
+[Portfolio](https://medalaa.nexacrafters.com) · [WhatsApp](https://wa.me/medalaa) · [medalaa@nexacrafters.com](mailto:medalaa@nexacrafters.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-alaa-kanzari) · [X](https://x.com/MedAlaaKanzari)
